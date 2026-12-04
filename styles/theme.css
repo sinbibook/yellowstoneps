@@ -1,0 +1,11 @@
+/* CDN Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel&family=Lora&family=Noto+Serif+KR:wght@300;400;500;700&display=swap');
+
+/* CSS Variables */
+:root {
+  --font-ko-main: 'Noto Sans KR';
+  --font-ko-sub: 'Noto Serif KR';
+  --font-en-main: 'Lora';
+  --color-primary: #FFFFFF;
+  --color-secondary: #9EC790;
+}
